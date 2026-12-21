@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ChatDocs.Api/ChatDocs.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ChatDocs.IntegrationTests/ChatDocs.IntegrationTests.csproj" />
+    <Project Path="tests/ChatDocs.UnitTests/ChatDocs.UnitTests.csproj" />
+  </Folder>
+</Solution>
