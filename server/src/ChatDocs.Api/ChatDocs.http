@@ -1,0 +1,20 @@
+@baseUrl = http://localhost:5031
+
+###
+POST {{baseUrl}}/documents
+Content-Type: application/json
+
+{
+  "title": "IT Support and Incident Management",
+  "text": "Employees experiencing technical issues must create a support ticket through the internal IT portal.
+   Critical incidents affecting multiple employees must be reported immediately by contacting the IT support team. 
+   The IT department aims to acknowledge critical incidents within 15 minutes and high-priority incidents within 1 hour. 
+   Employees should include screenshots, error messages, and steps to reproduce the issue when submitting support tickets. 
+   Password reset requests must be verified by the IT support team before processing."
+}
+
+###
+POST {{baseUrl}}/ask
+Content-Type: application/json
+
+{ "question": "What should I do if I receive a suspicious email?" }
